@@ -1,0 +1,36 @@
+RS QUIZ MANAGER - PACCHETTO PWA IPHONE
+
+CONTENUTO
+- index.html: applicazione completa e banche dati incorporate
+- manifest.webmanifest: configurazione installazione PWA
+- sw.js: cache dell'applicazione per utilizzo offline
+- icons/: icone dell'app
+
+PUBBLICAZIONE SU GITHUB PAGES
+1. Aprire il repository dadonez/rs-quiz-manager.
+2. Caricare TUTTI i file e le cartelle contenuti in questa cartella nella RADICE del repository.
+   IMPORTANTE: index.html deve essere nella radice, non in una sottocartella.
+3. Fare Commit changes.
+4. Aprire Settings > Pages.
+5. In Build and deployment scegliere Deploy from a branch.
+6. Branch: main; Folder: /(root); premere Save.
+7. Attendere la pubblicazione. URL atteso:
+   https://dadonez.github.io/rs-quiz-manager/
+8. Aprire il sito su iPhone con Safari, attendere che carichi completamente,
+   poi Condividi > Aggiungi alla schermata Home.
+9. Lasciare il sito aperto online per il primo caricamento/cache; poi provare
+   la modalità aereo riaprendo l'icona dalla schermata Home.
+
+DATI E PRIVACY
+- Il repository contiene il codice dell'app e le banche dati, non i progressi personali.
+- Risposte, statistiche, segnalibri e sessioni sono memorizzati localmente nel browser
+  tramite localStorage. Ogni dispositivo/browser ha il proprio archivio locale.
+- NON esiste in questa versione un login, un database cloud o sincronizzazione tra dispositivi.
+- Se più persone usano lo stesso dispositivo e lo stesso profilo browser, possono condividere
+  lo stesso archivio locale. Per statistiche separate sullo stesso dispositivo servono account
+  individuali e un backend: non sono inclusi in questo pacchetto.
+- Non inserire password, dati sensibili o informazioni personali nel repository pubblico.
+
+AGGIORNAMENTI
+Quando si aggiorna l'app, aumentare CACHE_NAME in sw.js (es. ...-v2) per forzare
+il browser a scaricare una nuova cache.
