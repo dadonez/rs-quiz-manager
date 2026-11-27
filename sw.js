@@ -1,5 +1,5 @@
 /* RS Quiz Manager - cache offline per GitHub Pages */
-const CACHE_NAME = 'rsqm-iphone-v2-2-shell-v1';
+const CACHE_NAME = 'rsqm-iphone-v2-3-shell-v1';
 const CORE_ASSETS = [
   './',
   './index.html',

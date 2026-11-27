@@ -1,4 +1,4 @@
-RS QUIZ MANAGER - PACCHETTO PWA IPHONE
+RS QUIZ MANAGER - PACCHETTO PWA IPHONE · AGGIORNAMENTO 2.3
 
 CONTENUTO
 - index.html: applicazione completa e banche dati incorporate
@@ -31,6 +31,14 @@ DATI E PRIVACY
   individuali e un backend: non sono inclusi in questo pacchetto.
 - Non inserire password, dati sensibili o informazioni personali nel repository pubblico.
 
+AGGIORNAMENTO 2.3
+- Deduzioni logiche: sostituita la vecchia banca con tutti i 550 quesiti della banca dati ufficiale 2022 (numeri 1051–1600).
+- Matematica > Deduzioni logico-numeriche: aggiunti 392 quesiti quantitativi selezionati dalla stessa banca; esclusi sillogismi e analogie puramente verbali.
+- Nel quiz sono visibili le volte proposte, corrette, errate e la percentuale di correttezza per ogni domanda.
+- In Allenamento è disponibile il filtro per domande con correttezza inferiore al 50% (solo dopo almeno una risposta).
+- La chiave localStorage resta rsqm_prototype_v01: i progressi delle altre materie restano sul dispositivo. Le statistiche delle vecchie domande della precedente banca Deduzioni non vengono trasferite ai nuovi identificativi.
+- Cache PWA aggiornata per scaricare la nuova versione.
+
 AGGIORNAMENTI
-Quando si aggiorna l'app, aumentare CACHE_NAME in sw.js (es. ...-v2) per forzare
-il browser a scaricare una nuova cache.
+Quando si aggiorna l'app, aumentare CACHE_NAME in sw.js per forzare il browser
+a scaricare una nuova cache.
